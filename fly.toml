@@ -9,7 +9,7 @@ primary_region = "lhr"  # London — change to your preferred region
 
 [env]
   # Non-secret config (secrets are set via: fly secrets set KEY=value)
-  GEMINI_MODEL = "gemini-2.5-flash"
+  GEMINI_MODEL = "gemini-3.1-flash-lite"
 
 [[vm]]
   memory = "256mb"
