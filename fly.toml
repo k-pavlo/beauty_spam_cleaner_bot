@@ -1,0 +1,17 @@
+# fly.toml — Beauty Guard Bot
+# This is a background worker (long-polling), NOT a web app.
+# No [http_service] or [[services]] needed.
+
+app = "beauty-guard-bot"
+primary_region = "lhr"  # London — change to your preferred region
+
+[build]
+
+[env]
+  # Non-secret config (secrets are set via: fly secrets set KEY=value)
+  GEMINI_MODEL = "gemini-2.5-flash"
+
+[[vm]]
+  memory = "256mb"
+  cpu_kind = "shared"
+  cpus = 1
